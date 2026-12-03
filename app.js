@@ -40,7 +40,7 @@ app.use(function(err, req, res, next) {
 
 // Connect to MongoDB
 mongoose.connect(process.env.MONGODB_URL, { 
-    dbName: 'your_database' // Update this to your name of your database
+    dbName: 'stored-list' // Update this to your name of your database
  })
     .then(function() {
         console.log('Connected to MongoDB!');

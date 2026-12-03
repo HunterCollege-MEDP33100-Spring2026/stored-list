@@ -1,7 +1,11 @@
-<h1>Express</h1>
-<ul>
-{{#each list}}
-<li>{{this}}</li>
-{{/each}}
-</ul>
-
+<main class="card">
+  <h1>{{title}}</h1>
+  <p class="subtitle">Everything I need to pick up to bake a strawberry cake.</p>
+  <ul class="list">
+  {{#each list}}
+    <li>{{this.text}}</li>
+  {{else}}
+    <li class="empty">No items found. Check your database name and collection.</li>
+  {{/each}}
+  </ul>
+</main>

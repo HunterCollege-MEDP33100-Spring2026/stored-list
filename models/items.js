@@ -1,1 +1,7 @@
-// Your code goes here
+const mongoose = require('mongoose');
+
+const schema = new mongoose.Schema({
+    text: String,
+});
+
+module.exports = mongoose.model('items', schema, 'items');
